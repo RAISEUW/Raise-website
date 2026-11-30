@@ -14,14 +14,16 @@
 
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
   function safeUrl(u) { try { var url = new URL(u, location.href); return url.protocol === 'https:' ? url.href : ''; } catch (e) { return ''; } }
+  function localPage(u) { return typeof u === 'string' && /^project-[a-z0-9-]+\.html$/.test(u) ? u : ''; }
   function safeImage(path) { return typeof path === 'string' && /^assets\/projects\/[a-z0-9-]+\.(webp|jpg|png)$/.test(path) ? path : ''; }
-  var STATUS = { preliminary: 'Preliminary', papers: 'Papers' };
+  var STATUS = { preliminary: 'Preliminary', papers: 'Papers', planned: 'Planned' };
 
   function tile(p, opts) {
-    var url = p.link && safeUrl(p.link.url);
+    var local = p.link && localPage(p.link.url);
+    var url = local || (p.link && safeUrl(p.link.url));
     var img = safeImage(p.image);
     var tag = url ? 'a' : 'div';
-    var attrs = url ? ' href="' + esc(url) + '" target="_blank" rel="noopener"' : '';
+    var attrs = url ? ' href="' + esc(url) + '"' + (local ? '' : ' target="_blank" rel="noopener"') : '';
     var minimal = !!opts.minimal;
     return '<' + tag + ' class="ptile ptile--' + esc(p.thrust) + (img ? ' ptile--img' : '') + (minimal ? ' ptile--minimal' : '') + (url ? '' : ' ptile--nolink') + '"' + attrs + '>' +
       '<div class="ptile__visual" aria-hidden="true">' +
@@ -32,7 +34,7 @@
         (!minimal && STATUS[p.status] ? '<span class="ptile__meta">' + esc(STATUS[p.status]) + '</span>' : '') +
         '<h3 class="ptile__name">' + esc(p.name) + '</h3>' +
         (p.partner ? '<p class="ptile__partner">' + esc(p.partner) + '</p>' : '') +
-        (!minimal && url ? '<span class="ptile__link">' + esc(p.link.label) + ' <span class="arr">↗</span></span>' : '') +
+        (!minimal && url ? '<span class="ptile__link">' + esc(p.link.label) + (local ? ' <span class="arr">→</span>' : ' <span class="arr">↗</span>') + '</span>' : '') +
         (!minimal && p.linkTodo ? '<span class="ptile__todo">TODO: ' + esc(p.linkTodo) + '</span>' : '') +
       '</div></' + tag + '>';
   }
