@@ -364,6 +364,8 @@ h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; letter-spacing: -.
 .partner__media { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--sand-2); border-bottom: 1px solid var(--line); }
 .partner__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s var(--ease); }
 .partner:hover .partner__media img { transform: scale(1.025); }
+.partner--nolink:hover { border-color: var(--line); transform: none; box-shadow: none; }
+.partner--nolink:hover .partner__media img { transform: none; }
 .partner--logo .partner__media img { object-fit: contain; padding: clamp(24px, 4vw, 48px); background: #fff; }
 .partner__name { display: block; padding: 15px 17px 17px; font-size: 15px; font-weight: 600; line-height: 1.3; }
 @media (max-width: 900px) { .partners { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
