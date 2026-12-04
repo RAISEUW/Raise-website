@@ -1,6 +1,23 @@
 window.RAISE_SITE_DATA = {
   "publications": [
     {
+      "title": "YouCred: An Online Tool Co-Designed with Fact-Checkers for Misinformation Discovery on YouTube",
+      "authors": "Prerna Juneja, Dongkai Xie, Guangyin Ye, Tanushree Mitra",
+      "venue": "Proceedings of the ACM on Human-Computer Interaction (CSCW 2026)",
+      "year": 2026,
+      "tags": [
+        "fact-checking",
+        "youtube",
+        "co-design"
+      ],
+      "themes": [
+        "misinformation"
+      ],
+      "url": "https://doi.org/10.1145/3817042",
+      "hero": false,
+      "selected": true
+    },
+    {
       "title": "HERA: Harness-Environment Co-Evolution for Reliable Agentic Abstention",
       "authors": "Han Luo, Bingbing Wen, Guang Yang, Zora Zhiruo Wang, Pan Lu, Lucy Lu Wang",
       "venue": "arXiv preprint",
@@ -208,7 +225,7 @@ window.RAISE_SITE_DATA = {
     {
       "title": "Language Scent: Exploring Cross-Language Information Navigation",
       "authors": "Jiawen Stefanie Zhu, Katharina Reinecke, Tanushree Mitra",
-      "venue": "arXiv preprint",
+      "venue": "UIST 2026",
       "year": 2026,
       "tags": [
         "multilingual",
@@ -218,6 +235,57 @@ window.RAISE_SITE_DATA = {
         "search"
       ],
       "url": "https://arxiv.org/abs/2604.03604",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "ABLEIST: Intersectional Disability Bias in LLM-Generated Hiring Scenarios",
+      "authors": "Mahika Phutane, Hayoung Jung, Matthew Kim, Tanushree Mitra, Aditya Vashistha",
+      "venue": "AIES 2026",
+      "year": 2026,
+      "tags": [
+        "disability",
+        "bias",
+        "hiring"
+      ],
+      "themes": [
+        "fairness",
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2510.10998",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Who's Asking? Simulating Role-Based Questions for Conversational AI Evaluation",
+      "authors": "Navreet Kaur, Hoda Ayad, Hayoung Jung, Shravika Mittal, Munmun De Choudhury, Tanushree Mitra",
+      "venue": "Findings of ACL 2026",
+      "year": 2026,
+      "tags": [
+        "evaluation",
+        "user simulation"
+      ],
+      "themes": [
+        "llm",
+        "alignment"
+      ],
+      "url": "https://arxiv.org/abs/2510.16829",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Human-AI Interaction Alignment: Designing, Evaluating, and Evolving Value-Centered AI For Reciprocal Human-AI Futures",
+      "authors": "Hua Shen, Tiffany Knearem, Divy Thakkar, Pat Pataranutaporn, Anoop K Sinha, Yike Shi, Jenny T Liang, Lama Ahmad, Tanushree Mitra, Brad A Myers, Yang Li",
+      "venue": "CHI 2026 Extended Abstracts",
+      "year": 2026,
+      "tags": [
+        "human-ai alignment",
+        "values"
+      ],
+      "themes": [
+        "alignment"
+      ],
+      "url": "https://doi.org/10.1145/3772363.3778710",
       "hero": false,
       "selected": false
     },
@@ -270,7 +338,7 @@ window.RAISE_SITE_DATA = {
       ],
       "url": "https://arxiv.org/abs/2602.15259",
       "hero": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Clarify or Answer: Reinforcement Learning for Agentic VQA with Context Under-specification",
