@@ -9,7 +9,7 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BACK = "preview-gallery.html#projects"  # TODO before launch: point at the homepage gallery
+BACK = "index.html#projects"
 
 PAGES = {
     "kuow": {

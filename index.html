@@ -7,8 +7,9 @@
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <title>RAISE · Responsibility in AI Systems &amp; Experiences — University of Washington</title>
 <meta name="description" content="The Center for Responsibility in AI Systems and Experiences (RAISE) at the University of Washington advances AI that serves the public good, builds trust, and supports open innovation." />
-<link rel="preload" as="image" href="assets/hero/oud-myths-paper-collage.webp" type="image/webp" />
 <link rel="stylesheet" href="assets/raise.css" />
+<link rel="stylesheet" href="assets/showcase.css" />
+<meta name="robots" content="noindex" />
 <link rel="icon" href="assets/raise-icon.jpg" />
 </head>
 <body>
@@ -21,7 +22,7 @@
       <img class="brand__logo" src="assets/raise-logo-uw-white.webp" alt="" width="1284" height="109" />
     </a>
     <nav class="nav" aria-label="Primary">
-      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
       <a href="publications.html">Publications</a>
       <a href="people.html">People</a>
       <a href="talks.html">Talks</a>
@@ -40,7 +41,7 @@
 <nav class="mobile-nav" id="mobileNav" aria-label="Mobile" aria-hidden="true">
   <button class="close" id="menuClose" aria-label="Close menu">×</button>
   <a href="index.html" aria-current="page">Home</a>
-  <a href="#research">Research</a>
+  <a href="#projects">Projects</a>
   <a href="publications.html">Publications</a>
   <a href="people.html">People</a>
   <a href="talks.html">Talks</a>
@@ -50,137 +51,26 @@
 </nav>
 
 <main id="main-content">
-  <!-- ============ HERO — latest research carousel ============ -->
-  <section class="hero" id="hero">
-    <div class="hero__slides">
-      <article class="hero-slide active" data-slide="0">
-        <div class="hero-slide__bg hero-slide__bg--1" aria-hidden="true" style="background-image:url('assets/hero/oud-myths-paper-collage.webp')"></div>
-        <div class="hero__scrim"></div>
-        <div class="hero-slide__content">
-          <span class="hero__kicker">Recent research · ICWSM 2025</span>
-          <h1 class="display">Online myths on opioid use disorder: Reddit vs. large language models</h1>
-          <p class="hero__dek">Shravika Mittal, Hayoung Jung, Mai ElSherief, Tanushree Mitra, Munmun De Choudhury</p>
-          <div class="hero__actions">
-            <a class="btn btn--light" href="https://ojs.aaai.org/index.php/ICWSM/article/view/35870" target="_blank" rel="noopener">Read the paper <span class="arr">↗</span></a>
-            <a class="btn btn--onpurple-ghost" href="publications.html">All publications</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="hero-slide" data-slide="1">
-        <div class="hero-slide__bg hero-slide__bg--2" aria-hidden="true" style="background-image:url('assets/hero/geolocation-search-audit-paper.webp')"></div>
-        <div class="hero__scrim"></div>
-        <div class="hero-slide__content">
-          <span class="hero__kicker">Recent research · ICWSM 2025</span>
-          <h1 class="display">A geolocation audit of YouTube search for COVID-19 misinformation</h1>
-          <p class="hero__dek">Hayoung Jung, Prerna Juneja, Tanushree Mitra — algorithmic behaviors across the US and South Africa</p>
-          <div class="hero__actions">
-            <a class="btn btn--light" href="https://ojs.aaai.org/index.php/ICWSM/article/view/35854" target="_blank" rel="noopener">Read the paper <span class="arr">↗</span></a>
-            <a class="btn btn--onpurple-ghost" href="publications.html">All publications</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="hero-slide" data-slide="2">
-        <div class="hero-slide__bg hero-slide__bg--3" aria-hidden="true" style="background-image:url('assets/hero/myth-triage-switchyard.webp')"></div>
-        <div class="hero__scrim"></div>
-        <div class="hero-slide__content">
-          <span class="hero__kicker">Recent research · EMNLP 2025</span>
-          <h1 class="display">MythTriage: scalable detection of opioid use disorder myths on video platforms</h1>
-          <p class="hero__dek">Hayoung Jung, Shravika Mittal, Ananya Aatreya, Navreet Kaur, Munmun De Choudhury, Tanushree Mitra</p>
-          <div class="hero__actions">
-            <a class="btn btn--light" href="https://arxiv.org/abs/2506.00308" target="_blank" rel="noopener">Read the paper <span class="arr">↗</span></a>
-            <a class="btn btn--onpurple-ghost" href="publications.html">All publications</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="hero-slide" data-slide="3">
-        <div class="hero-slide__bg hero-slide__bg--4" aria-hidden="true" style="background-image:url('assets/hero/bidirectional-alignment-apparatus.webp')"></div>
-        <div class="hero__scrim"></div>
-        <div class="hero-slide__content">
-          <span class="hero__kicker">Recent research · CHI 2025</span>
-          <h1 class="display">Bidirectional human–AI alignment: emerging challenges and opportunities</h1>
-          <p class="hero__dek">Hua Shen, Tanushree Mitra, Yun Huang, Diyi Yang, Marti Hearst &amp; colleagues</p>
-          <div class="hero__actions">
-            <a class="btn btn--light" href="https://dl.acm.org/doi/abs/10.1145/3706599.3716291" target="_blank" rel="noopener">Read the paper <span class="arr">↗</span></a>
-            <a class="btn btn--onpurple-ghost" href="publications.html">All publications</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="hero-slide" data-slide="4">
-        <div class="hero-slide__bg hero-slide__bg--5" aria-hidden="true" style="background-image:url('assets/hero/epistemic-library-viewer.webp')"></div>
-        <div class="hero__scrim"></div>
-        <div class="hero-slide__content">
-          <span class="hero__kicker">Recent research · COLM 2025</span>
-          <h1 class="display">Epistemic alignment: a mediating framework for user–LLM knowledge delivery</h1>
-          <p class="hero__dek">Nicholas Clark, Hua Shen, Bill Howe, Tanushree Mitra</p>
-          <div class="hero__actions">
-            <a class="btn btn--light" href="https://openreview.net/pdf?id=Orvjm9UqH2" target="_blank" rel="noopener">Read the paper <span class="arr">↗</span></a>
-            <a class="btn btn--onpurple-ghost" href="publications.html">All publications</a>
-          </div>
-        </div>
-      </article>
-    </div>
-
-    <!-- bottom rail: 5 latest, horizontally scrollable -->
-    <nav class="hero__rail" aria-label="Recent research">
-      <div class="hero__rail-inner">
-        <div class="hero__rail-track" id="railTrack">
-          <button class="rail-item" data-go="0" aria-current="true"><span class="rail-item__bar"></span><span class="rail-item__num">01 / 05 · ICWSM</span><span class="rail-item__title">Online myths on opioid use disorder</span></button>
-          <button class="rail-item" data-go="1" aria-current="false"><span class="rail-item__bar"></span><span class="rail-item__num">02 / 05 · ICWSM</span><span class="rail-item__title">Auditing YouTube for COVID-19 misinformation</span></button>
-          <button class="rail-item" data-go="2" aria-current="false"><span class="rail-item__bar"></span><span class="rail-item__num">03 / 05 · EMNLP</span><span class="rail-item__title">MythTriage: detecting OUD myths at scale</span></button>
-          <button class="rail-item" data-go="3" aria-current="false"><span class="rail-item__bar"></span><span class="rail-item__num">04 / 05 · CHI</span><span class="rail-item__title">Bidirectional human–AI alignment</span></button>
-          <button class="rail-item" data-go="4" aria-current="false"><span class="rail-item__bar"></span><span class="rail-item__num">05 / 05 · COLM</span><span class="rail-item__title">Epistemic alignment for user–LLM delivery</span></button>
-        </div>
-        <button class="carousel-toggle" id="carouselToggle" type="button" aria-pressed="false" aria-label="Pause research carousel">Pause</button>
+  <!-- ============ FIRST SCREEN: background image, short intro, project gallery ============ -->
+  <section class="bghero bghero--full" id="hero-bg">
+    <img class="bghero__img" id="heroImg" src="assets/backgrounds/seattle-central-library.webp" alt="" width="1299" height="924" />
+    <div class="bghero__inner">
+      <div class="bghero__intro">
+        <p class="bghero__tag">AI that serves the public good, builds trust, and supports open innovation.</p>
+        <p class="bghero__dek">We work with cities, newsrooms, and communities to build and evaluate AI where markets won’t. A center at the University of Washington Information School.</p>
       </div>
-    </nav>
-  </section>
-
-  <!-- ============ MISSION ============ -->
-  <section class="section">
-    <div class="wrap mission reveal">
-      <div class="mission__label"><span class="eyebrow eyebrow--bare">About RAISE</span></div>
-      <div>
-        <p>The Center for Responsibility in AI Systems &amp; Experiences advances artificial intelligence that serves the public good, builds trust, and supports open innovation. Our work centers on three aims that define responsible AI in practice.</p>
-        <div class="aims-inline">
-          <span class="tag">applied AI</span>
-          <span class="tag">epistemic foundations</span>
-          <span class="tag">open &amp; specialized systems</span>
+      <div class="gallery gallery--onimage" id="gallery">
+        <div class="gallery__bar">
+          <h2 class="gallery__title" id="projects">Projects</h2>
+          <div class="gallery__nav">
+            <button class="gallery__btn" type="button" data-dir="-1" aria-label="Previous projects">←</button>
+            <button class="gallery__btn" type="button" data-dir="1" aria-label="Next projects">→</button>
+          </div>
         </div>
+        <div class="gallery__track" tabindex="0" role="region" aria-label="Project gallery, scrolls horizontally"></div>
       </div>
     </div>
-  </section>
-
-  <!-- ============ RESEARCH AIMS ============ -->
-  <section class="section sand" id="research">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <div class="section-head__title">
-          <span class="eyebrow">Three research aims</span>
-          <h2 class="h2">Responsible AI in practice</h2>
-        </div>
-      </div>
-      <div class="aims-grid">
-        <article class="aim-card aim-1 reveal">
-          <div class="aim-card__top"><span class="aim-card__num">I</span><span class="aim-card__count">Aim I</span></div>
-          <h3>Applied AI in Underserved Areas</h3>
-          <p>We study applications of AI in areas underserved by market incentives, especially in the public sector and the physical, life, and social sciences. We aim to improve equitable access and use as the world adapts to the proliferation of AI.</p>
-        </article>
-        <article class="aim-card aim-2 reveal">
-          <div class="aim-card__top"><span class="aim-card__num">II</span><span class="aim-card__count">Aim II</span></div>
-          <h3>Epistemological Foundations of AI</h3>
-          <p>We study how AI systems generate and justify claims across pre-training, mid-training, and post-training stages. Our focus is on the epistemological foundations of trust: how errors arise, when abstention is the right choice, how uncertainty should be communicated, and how explanations can support human oversight. By grounding trust in epistemology, we aim to create systems aligned with human values.</p>
-        </article>
-        <article class="aim-card aim-3 reveal">
-          <div class="aim-card__top"><span class="aim-card__num">III</span><span class="aim-card__count">Aim III</span></div>
-          <h3>Open &amp; Specialized Systems</h3>
-          <p>Large proprietary models limit transparency, adaptability, and governance. We advance smaller, open-weight, and open-source models that can be adapted and fine-tuned in specialized settings. These models reduce dependency on closed APIs, lower costs, and enable communities to govern AI systems according to their needs.</p>
-        </article>
-      </div>
-    </div>
+    <span class="bghero__credit" id="heroCredit">Seattle Central Library · Carol M. Highsmith, Library of Congress (public domain)</span>
   </section>
 
   <!-- ============ SELECTED PUBLICATIONS ============ -->
@@ -362,7 +252,7 @@
       <div class="footer-cols">
         <div class="footer-col">
           <h4>Explore</h4>
-          <ul><li><a href="#research">Research aims</a></li><li><a href="publications.html">Publications</a></li><li><a href="people.html">People</a></li><li><a href="talks.html">Talks</a></li></ul>
+          <ul><li><a href="#projects">Projects</a></li><li><a href="publications.html">Publications</a></li><li><a href="people.html">People</a></li><li><a href="talks.html">Talks</a></li></ul>
         </div>
         <div class="footer-col">
           <h4>Community</h4>
@@ -383,5 +273,7 @@
 
 <script src="data/site-data.js"></script>
 <script src="assets/site.js"></script>
+<script src="assets/showcase.js"></script>
+<script src="assets/preview.js"></script>
 </body>
 </html>

@@ -13,7 +13,7 @@
     tiles: params.get('tiles') === 'type' ? 'type' : 'ph',
     hero: HEROES[params.get('hero')] ? params.get('hero') : 'library'
   };
-  var page = (location.pathname.split('/').pop() || '').toLowerCase();
+  var page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
   var heroImg = document.getElementById('heroImg');
   var heroCredit = document.getElementById('heroCredit');
   document.body.classList.add('show-todo', 'has-preview-bar');
@@ -56,7 +56,7 @@
   }
   var bar = document.createElement('div');
   bar.className = 'preview-bar'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Design preview controls');
-  bar.appendChild(group('Layout', [link('preview-gallery.html', 'Gallery'), link('preview-pillars.html', 'Pillars')]));
+  bar.appendChild(group('Layout', [link('index.html', 'Gallery'), link('preview-pillars.html', 'Pillars')]));
   if (heroImg) bar.appendChild(group('Background', [toggle('hero', 'library', 'Library'), toggle('hero', 'campus', 'Campus'), toggle('hero', 'none', 'Plain')]));
   bar.appendChild(group('Tiles', [toggle('tiles', 'ph', 'Images'), toggle('tiles', 'type', 'Typographic')]));
   document.body.appendChild(bar);
