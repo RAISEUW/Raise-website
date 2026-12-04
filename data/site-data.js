@@ -1,6 +1,582 @@
 window.RAISE_SITE_DATA = {
   "publications": [
     {
+      "title": "YouCred: An Online Tool Co-Designed with Fact-Checkers for Misinformation Discovery on YouTube",
+      "authors": "Prerna Juneja, Dongkai Xie, Guangyin Ye, Tanushree Mitra",
+      "venue": "Proceedings of the ACM on Human-Computer Interaction (CSCW 2026)",
+      "year": 2026,
+      "tags": [
+        "fact-checking",
+        "youtube",
+        "co-design"
+      ],
+      "themes": [
+        "misinformation"
+      ],
+      "url": "https://doi.org/10.1145/3817042",
+      "hero": false,
+      "selected": true
+    },
+    {
+      "title": "HERA: Harness-Environment Co-Evolution for Reliable Agentic Abstention",
+      "authors": "Han Luo, Bingbing Wen, Guang Yang, Zora Zhiruo Wang, Pan Lu, Lucy Lu Wang",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "tags": [
+        "abstention",
+        "agents"
+      ],
+      "themes": [
+        "llm",
+        "alignment"
+      ],
+      "url": "https://arxiv.org/abs/2610.06563",
+      "resources": [
+        {
+          "label": "Project site",
+          "url": "https://hera-bench.github.io/"
+        }
+      ],
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "You're Hired: Strategic Model Selection for LLM Collaboration",
+      "authors": "Zongwan Cao, Ziyuan Yang, Shangbin Feng, Michael Duan, Skyler Hallinan, Bingbing Wen, Lucy Lu Wang, Yulia Tsvetkov",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "tags": [
+        "model collaboration"
+      ],
+      "themes": [
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2609.38816",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Spurious Tool Use: When RL Agents Learn the Wrong Reason to Act",
+      "authors": "Yiwei Yang, Haoxiang Zhang, Bingbing Wen, Yao Lu, Yuchen Wu, Lei Zhang, Julian McAuley, Pan Lu, Bill Howe",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "tags": [
+        "spurious correlations",
+        "agents",
+        "reinforcement learning"
+      ],
+      "themes": [
+        "llm",
+        "alignment"
+      ],
+      "url": "https://arxiv.org/abs/2609.16268",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "TraversRL: Traversable Pedestrian Pathway Generation With Reinforcement Learning",
+      "authors": "Bin Han, Robert Wolfe, Bill Howe",
+      "venue": "ECCV 2026",
+      "year": 2026,
+      "tags": [
+        "accessibility",
+        "urban computing",
+        "reinforcement learning"
+      ],
+      "themes": [
+        "fairness"
+      ],
+      "url": "https://arxiv.org/abs/2607.17479",
+      "resources": [
+        {
+          "label": "Code",
+          "url": "https://github.com/BeanHam/2026-pathway-generation"
+        }
+      ],
+      "hero": false,
+      "selected": true
+    },
+    {
+      "title": "Agentic Abstention: Do Agents Know When to Stop Instead of Act?",
+      "authors": "Han Luo, Bingbing Wen, Lucy Lu Wang",
+      "venue": "NeurIPS 2026",
+      "year": 2026,
+      "tags": [
+        "abstention",
+        "agents"
+      ],
+      "themes": [
+        "llm",
+        "alignment"
+      ],
+      "url": "https://arxiv.org/abs/2606.28733",
+      "resources": [
+        {
+          "label": "Project site",
+          "url": "https://agentic-abstention.github.io/"
+        }
+      ],
+      "hero": false,
+      "selected": true
+    },
+    {
+      "title": "Illusions of the Gold Standard: A Large-scale Analysis of Human Evaluation Protocols for Long-form Text Generation",
+      "authors": "Katelyn Xiaoying Mei, Yi-Li Hsu, Minjoon Choi, Zongwan Cao, Chenjun Xu, Bingbing Wen, Su Lin Blodgett, Lucy Lu Wang",
+      "venue": "ACL 2026",
+      "year": 2026,
+      "tags": [
+        "evaluation",
+        "human evaluation"
+      ],
+      "themes": [
+        "nlp",
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2606.07936",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Thinking Ahead: Prospection-Guided Retrieval of Memory with Language Models",
+      "authors": "Harshita Chopra, Krishna Kant Chintalapudi, Suman Nath, Ryen W. White, Chirag Shah",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "tags": [
+        "memory",
+        "retrieval"
+      ],
+      "themes": [
+        "search",
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2605.14177",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "STOP: Structured On-Policy Pruning of Long-Form Reasoning in Low-Data Regimes",
+      "authors": "Chenjun Xu, Zhennan Zhou, Zhan Su, Bill Howe, Lucy Lu Wang, Bingbing Wen",
+      "venue": "Findings of EMNLP 2026",
+      "year": 2026,
+      "tags": [
+        "reasoning",
+        "efficiency"
+      ],
+      "themes": [
+        "llm",
+        "nlp"
+      ],
+      "url": "https://arxiv.org/abs/2605.13165",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Beyond Cooperative Simulators: Generating Realistic User Personas for Robust Evaluation of LLM Agents",
+      "authors": "Harshita Chopra, Kshitish Ghate, Aylin Caliskan, Tadayoshi Kohno, Chirag Shah, Natasha Jaques",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "tags": [
+        "agents",
+        "evaluation",
+        "user simulation"
+      ],
+      "themes": [
+        "llm",
+        "ethics"
+      ],
+      "url": "https://arxiv.org/abs/2605.12894",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Deep Reasoning in General Purpose Agents via Structured Meta-Cognition",
+      "authors": "Dean Light, Michael Theologitis, Kshitish Ghate, Shuyue Stella Li, Benjamin Newman, Chirag Shah, Aylin Caliskan, Pang Wei Koh, Dan Suciu, Yulia Tsvetkov",
+      "venue": "NeurIPS 2026",
+      "year": 2026,
+      "tags": [
+        "agents",
+        "reasoning",
+        "metacognition"
+      ],
+      "themes": [
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2605.11388",
+      "hero": false,
+      "selected": true
+    },
+    {
+      "title": "MixAtlas: Uncertainty-aware Data Mixture Optimization for Multimodal LLM Midtraining",
+      "authors": "Bingbing Wen, Sirajul Salekin, Feiyang Kang, Bill Howe, Lucy Lu Wang, Javier Movellan, Manjot Bilkhu",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "tags": [
+        "data mixtures",
+        "multimodal",
+        "uncertainty"
+      ],
+      "themes": [
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2604.14198",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Language Scent: Exploring Cross-Language Information Navigation",
+      "authors": "Jiawen Stefanie Zhu, Katharina Reinecke, Tanushree Mitra",
+      "venue": "UIST 2026",
+      "year": 2026,
+      "tags": [
+        "multilingual",
+        "information seeking"
+      ],
+      "themes": [
+        "search"
+      ],
+      "url": "https://arxiv.org/abs/2604.03604",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "ABLEIST: Intersectional Disability Bias in LLM-Generated Hiring Scenarios",
+      "authors": "Mahika Phutane, Hayoung Jung, Matthew Kim, Tanushree Mitra, Aditya Vashistha",
+      "venue": "AIES 2026",
+      "year": 2026,
+      "tags": [
+        "disability",
+        "bias",
+        "hiring"
+      ],
+      "themes": [
+        "fairness",
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2510.10998",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Who's Asking? Simulating Role-Based Questions for Conversational AI Evaluation",
+      "authors": "Navreet Kaur, Hoda Ayad, Hayoung Jung, Shravika Mittal, Munmun De Choudhury, Tanushree Mitra",
+      "venue": "Findings of ACL 2026",
+      "year": 2026,
+      "tags": [
+        "evaluation",
+        "user simulation"
+      ],
+      "themes": [
+        "llm",
+        "alignment"
+      ],
+      "url": "https://arxiv.org/abs/2510.16829",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Human-AI Interaction Alignment: Designing, Evaluating, and Evolving Value-Centered AI For Reciprocal Human-AI Futures",
+      "authors": "Hua Shen, Tiffany Knearem, Divy Thakkar, Pat Pataranutaporn, Anoop K Sinha, Yike Shi, Jenny T Liang, Lama Ahmad, Tanushree Mitra, Brad A Myers, Yang Li",
+      "venue": "CHI 2026 Extended Abstracts",
+      "year": 2026,
+      "tags": [
+        "human-ai alignment",
+        "values"
+      ],
+      "themes": [
+        "alignment"
+      ],
+      "url": "https://doi.org/10.1145/3772363.3778710",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Follow the Rules (or Not): Community Norms and AI-Generated Support in Online Health Communities",
+      "authors": "Shravika Mittal, Erin Kasson, Layna Paraboschi, Eleanor Laufenberg, Jiawei Zhou, Patricia A. Cavazos-Rehg, Tanushree Mitra, Munmun De Choudhury",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "tags": [
+        "online health communities",
+        "community norms"
+      ],
+      "themes": [
+        "llm",
+        "ethics"
+      ],
+      "url": "https://arxiv.org/abs/2603.19093",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "iAgentBench: Benchmarking Sensemaking Capabilities of Information-Seeking Agents on High-Traffic Topics",
+      "authors": "Preetam Prabhu Srikar Dammu, Arnav Palkhiwala, Tanya Roosta, Chirag Shah",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "tags": [
+        "agents",
+        "sensemaking",
+        "benchmark"
+      ],
+      "themes": [
+        "search",
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2603.04656",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Position: Knowing Isn't Understanding: Re-grounding Generative Proactivity with Epistemic and Behavioral Insight",
+      "authors": "Kirandeep Kaur, Xingda Lyu, Chirag Shah",
+      "venue": "ICML 2026",
+      "year": 2026,
+      "tags": [
+        "proactive agents"
+      ],
+      "themes": [
+        "search",
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2602.15259",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Clarify or Answer: Reinforcement Learning for Agentic VQA with Context Under-specification",
+      "authors": "Zongwan Cao, Bingbing Wen, Lucy Lu Wang",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "tags": [
+        "clarification",
+        "vision-language models"
+      ],
+      "themes": [
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2601.16400",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "ClaimDB: A Fact Verification Benchmark over Large Structured Data",
+      "authors": "Michael Theologitis, Preetam Prabhu Srikar Dammu, Chirag Shah, Dan Suciu",
+      "venue": "ACL 2026",
+      "year": 2026,
+      "tags": [
+        "fact verification",
+        "databases",
+        "benchmark"
+      ],
+      "themes": [
+        "misinformation",
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2601.14698",
+      "resources": [
+        {
+          "label": "Project site",
+          "url": "https://claimdb.github.io/"
+        }
+      ],
+      "hero": false,
+      "selected": true
+    },
+    {
+      "title": "PROPER Agents: Proactivity Driven Personalized Agents for Advancing Knowledge Gap Navigation",
+      "authors": "Kirandeep Kaur, Vinayak Gupta, Aditya Gupta, Chirag Shah",
+      "venue": "Findings of ACL 2026",
+      "year": 2026,
+      "tags": [
+        "proactive agents",
+        "personalization"
+      ],
+      "themes": [
+        "search",
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2601.09926",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Epistemic Parity: Reproducibility as an Evaluation Metric for Differential Privacy",
+      "authors": "Lucas Rosenblatt, Bernease Herman, Anastasia Holovenko, Wonkwon Lee, Joshua Loftus, Elizabeth McKinnie, Taras Rumezhak, Andrii Stadnik, Bill Howe, Julia Stoyanovich",
+      "venue": "Communications of the ACM 69(7)",
+      "year": 2026,
+      "tags": [
+        "differential privacy",
+        "reproducibility"
+      ],
+      "themes": [
+        "privacy"
+      ],
+      "url": "https://doi.org/10.1145/3807967",
+      "hero": false,
+      "selected": true
+    },
+    {
+      "title": "ValueVet: Auditing Recommender Systems for Fairness and Value Alignment Using Constitutional AI Principles",
+      "authors": "Julia Kharchenko, Chirag Shah",
+      "venue": "RecSys 2026",
+      "year": 2026,
+      "tags": [
+        "recommender systems",
+        "auditing"
+      ],
+      "themes": [
+        "fairness",
+        "alignment"
+      ],
+      "url": "https://doi.org/10.1145/3773078.3841265",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "A Design Science Framework for Human-Agent Teams in Information Retrieval",
+      "authors": "Chirag Shah, Lynda Tamine, Mouly Dewan",
+      "venue": "ICTIR 2026",
+      "year": 2026,
+      "tags": [
+        "human-agent teams",
+        "information retrieval"
+      ],
+      "themes": [
+        "search"
+      ],
+      "url": "https://doi.org/10.1145/3805713.3820408",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "TopicTune: A Topic Alignment Approach to Improve LLMs Reasoning on Social Questions",
+      "authors": "Maryam Amirizaniani, Baktash Ansari, Chirag Shah, Afra Mashhadi",
+      "venue": "ICTIR 2026",
+      "year": 2026,
+      "tags": [
+        "reasoning",
+        "social questions"
+      ],
+      "themes": [
+        "llm"
+      ],
+      "url": "https://doi.org/10.1145/3805713.3820427",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "LLM-driven Usefulness Judgment for Web Search Evaluation",
+      "authors": "Mouly Dewan, Jiqun Liu, Aditya Gautam, Chirag Shah",
+      "venue": "ICTIR 2026",
+      "year": 2026,
+      "tags": [
+        "evaluation",
+        "web search"
+      ],
+      "themes": [
+        "search",
+        "llm"
+      ],
+      "url": "https://doi.org/10.1145/3805713.3820429",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Rethinking Human-AI Collaboration in Information Seeking: Why Epistemic Incompatibility Demands New Design Paradigms",
+      "authors": "Chirag Shah",
+      "venue": "CHIIR 2026",
+      "year": 2026,
+      "tags": [
+        "human-ai collaboration",
+        "information seeking"
+      ],
+      "themes": [
+        "search"
+      ],
+      "url": "https://doi.org/10.1145/3786304.3787946",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Efficient and Responsible Adaptation of Large Language Models for Robust Top-k Recommendations",
+      "authors": "Kirandeep Kaur, Vinayak Gupta, Manya Chadha, Chirag Shah",
+      "venue": "ACM Transactions on Recommender Systems",
+      "year": 2026,
+      "tags": [
+        "recommender systems"
+      ],
+      "themes": [
+        "fairness",
+        "llm"
+      ],
+      "url": "https://doi.org/10.1145/3774778",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "TRUE: A Reproducible Framework for LLM-driven Relevance Judgment in Information Retrieval",
+      "authors": "Mouly Dewan, Jiqun Liu, Chirag Shah",
+      "venue": "WSDM 2026",
+      "year": 2026,
+      "tags": [
+        "relevance judgment",
+        "evaluation"
+      ],
+      "themes": [
+        "search",
+        "llm"
+      ],
+      "url": "https://doi.org/10.1145/3773966.3779397",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Why \"Human-AI Collaboration\" Obscures What Actually Happens in Information Seeking",
+      "authors": "Chirag Shah, Lynda Tamine",
+      "venue": "Journal of the Association for Information Science and Technology",
+      "year": 2026,
+      "tags": [
+        "human-ai collaboration",
+        "information seeking"
+      ],
+      "themes": [
+        "search"
+      ],
+      "url": "https://doi.org/10.1002/asi.70059",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "SimGuide: Typed Multi-Context User Representations for Preference-Conditioned Generation",
+      "authors": "Chirag Shah",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "tags": [
+        "personalization"
+      ],
+      "themes": [
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2608.24888",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Feedback-Aware MCTS for Goal-Oriented Information Seeking",
+      "authors": "Harshita Chopra, Chirag Shah",
+      "venue": "NeurIPS 2025",
+      "year": 2025,
+      "tags": [
+        "information seeking",
+        "planning"
+      ],
+      "themes": [
+        "search",
+        "llm"
+      ],
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/bc634a1a1203d0b10d33ededea67e4d5-Abstract-Conference.html",
+      "hero": false,
+      "selected": false
+    },
+    {
       "title": "Online myths on opioid use disorder: A comparison of Reddit and large language models",
       "shortTitle": "Online myths on opioid use disorder",
       "authors": "Shravika Mittal, Hayoung Jung, Mai ElSherief, Tanushree Mitra, Munmun De Choudhury",
@@ -56,7 +632,7 @@ window.RAISE_SITE_DATA = {
       "url": "https://arxiv.org/abs/2506.00308",
       "heroImage": "assets/hero/myth-triage-switchyard.webp",
       "hero": true,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Bidirectional Human-AI Alignment: Emerging Challenges and Opportunities",
@@ -76,7 +652,7 @@ window.RAISE_SITE_DATA = {
       "url": "https://dl.acm.org/doi/abs/10.1145/3706599.3716291",
       "heroImage": "assets/hero/bidirectional-alignment-apparatus.webp",
       "hero": true,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Exposure to content written by large language models can reduce stigma around opioid use disorder in online communities",
@@ -115,7 +691,7 @@ window.RAISE_SITE_DATA = {
       "url": "https://openreview.net/pdf?id=Orvjm9UqH2",
       "heroImage": "assets/hero/epistemic-library-viewer.webp",
       "hero": true,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Mind the Value-Action Gap: Do LLMs Act in Alignment with Their Values?",
@@ -134,7 +710,7 @@ window.RAISE_SITE_DATA = {
       ],
       "url": "https://arxiv.org/abs/2501.15463",
       "hero": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Towards Designing Social Interventions for Online Climate Change Denialism Discussions",
@@ -152,7 +728,7 @@ window.RAISE_SITE_DATA = {
       ],
       "url": "https://arxiv.org/abs/2507.06561",
       "hero": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Escaping the SpuriVerse",
@@ -240,76 +816,6 @@ window.RAISE_SITE_DATA = {
         "misinformation"
       ],
       "url": "https://arxiv.org/abs/2401.03533",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "From Paper to Card: Transforming Design Implications with Generative AI",
-      "authors": "Donghoon Shin, Lucy Lu Wang, Gary Hsieh",
-      "venue": "CHI 2024",
-      "year": 2024,
-      "tags": [
-        "llm",
-        "generative ai",
-        "human-centered ai"
-      ],
-      "themes": [
-        "llm"
-      ],
-      "url": "https://faculty.washington.edu/garyhs/docs/shin-CHI2024-paper2card.pdf",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Precise Debias: An Automatic Prompt Engineering Approach for Generative AI to Mitigate Image Demographic Biases",
-      "authors": "Colton Clemmer, Junhua Ding, Yunhe Feng",
-      "venue": "WACV 2024",
-      "year": 2024,
-      "tags": [
-        "generative ai",
-        "llm",
-        "bias"
-      ],
-      "themes": [
-        "fairness",
-        "llm"
-      ],
-      "url": "https://openaccess.thecvf.com/content/WACV2024/papers/Clemmer_PreciseDebias_An_Automatic_Prompt_Engineering_Approach_for_Generative_AI_To_WACV_2024_paper.pdf",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Recreational mobility prior and during the COVID-19 pandemic",
-      "authors": "Zahra Ghadiri, Afra Mashhadi, Marc Timme, Fakhteh Ghanbarnejad",
-      "venue": "Communications Physics 2024",
-      "year": 2024,
-      "tags": [
-        "privacy",
-        "diversity",
-        "accountability"
-      ],
-      "themes": [
-        "privacy"
-      ],
-      "url": "https://doi.org/10.1038/s42005-024-01535-7",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Resisting Dehumanization in the Age of “AI”",
-      "authors": "Emily M. Bender",
-      "venue": "Current Directions in Psychological Science 2024",
-      "year": 2024,
-      "tags": [
-        "ethics",
-        "bias",
-        "llm"
-      ],
-      "themes": [
-        "ethics",
-        "llm"
-      ],
-      "url": "https://doi.org/10.1177/09637214231217286",
       "hero": false,
       "selected": false
     },
@@ -436,42 +942,6 @@ window.RAISE_SITE_DATA = {
       "selected": false
     },
     {
-      "title": "Automated Metrics for Medical Multi-Document Summarization Disagree with Human Evaluations",
-      "authors": "Lucy Lu Wang, Yulia Otmakhova, Jay DeYoung, Thinh Hung Truong, Bailey Kuehl, Erin Bransom, Byron Wallace",
-      "venue": "ACL 2023",
-      "year": 2023,
-      "tags": [
-        "llm",
-        "nlp",
-        "generative ai"
-      ],
-      "themes": [
-        "nlp",
-        "llm"
-      ],
-      "url": "https://doi.org/10.18653/v1/2023.acl-long.549",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Data Statements: From Technical Concept to Community Practice",
-      "authors": "Angelina McMillan-Major, Emily M. Bender, Batya Friedman",
-      "venue": "ACM Journal of Responsible Computing 2023",
-      "year": 2023,
-      "tags": [
-        "nlp",
-        "transparency / explainability",
-        "ethics"
-      ],
-      "themes": [
-        "nlp",
-        "ethics"
-      ],
-      "url": "https://doi.org/10.1145/3594737",
-      "hero": false,
-      "selected": false
-    },
-    {
       "title": "Detecting Spurious Correlations via Robust Visual Concepts in Real and AI-Generated Image Classification",
       "authors": "Preetam Prabhu Srikar Dammu, Chirag Shah",
       "venue": "arXiv 2023",
@@ -502,164 +972,6 @@ window.RAISE_SITE_DATA = {
         "ethics"
       ],
       "url": "https://doi.org/10.48550/arxiv.2311.14948",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Fairness Constraints in Speech-to-Text Applications – Clinical Effects of Salivation",
-      "authors": "Mike H.M. Teodorescu, Ionut Taraboanta, Sorin Andrian, Angela C. Ghiorghe, Horia-Nicolai Teodorescu, Mihaela Grigorie",
-      "venue": "SpeD 2023",
-      "year": 2023,
-      "tags": [
-        "fairness",
-        "ethics",
-        "nlp"
-      ],
-      "themes": [
-        "fairness",
-        "nlp"
-      ],
-      "url": "https://doi.org/10.1109/SpeD59241.2023.10314880",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Inflorescence: A Framework for Evaluating Fairness with Clustered Federated Learning",
-      "authors": "Alex Kyllo, Afra Mashhadi",
-      "venue": "UbiComp/ISWC Adjunct 2023",
-      "year": 2023,
-      "tags": [
-        "fairness",
-        "privacy",
-        "federated learning"
-      ],
-      "themes": [
-        "fairness",
-        "privacy"
-      ],
-      "url": "https://doi.org/10.1145/3594739.3610678",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Investigating Code Generation Performance of ChatGPT with Crowdsourcing Social Data",
-      "authors": "Yunhe Feng, Sreecharan Vanam, Manasa Cherukupally, Weijian Zheng, Meikang Qiu, Haihua Chen",
-      "venue": "COMPSAC 2023",
-      "year": 2023,
-      "tags": [
-        "generative ai",
-        "llm",
-        "social media"
-      ],
-      "themes": [
-        "llm"
-      ],
-      "url": "https://doi.org/10.1109/COMPSAC57700.2023.00117",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Just Another Day on Twitter: A Complete 24 Hours of Twitter Data",
-      "authors": "Jürgen Pfeffer, Daniel Matter, Kokil Jaidka, Onur Varol, Afra Mashhadi, Jana Lasser, Dennis Assenmacher, Siqi Wu, Diyi Yang, Cornelia Brantner, Daniel M. Romero, Jahna Otterbacher, Carsten Schwemmer, Kenneth Joseph, David Garcia, Fred Morstatter",
-      "venue": "ICWSM 2023",
-      "year": 2023,
-      "tags": [
-        "social media",
-        "transparency / explainability",
-        "mis/dis-information"
-      ],
-      "themes": [
-        "misinformation"
-      ],
-      "url": "https://doi.org/10.1609/icwsm.v17i1.22215",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Open Domain Multi-document Summarization: A Comprehensive Study of Model Brittleness under Retrieval",
-      "authors": "John Giorgi, Luca Soldaini, Bo Wang, Gary Bader, Kyle Lo, Lucy Wang, Arman Cohan",
-      "venue": "Findings of EMNLP 2023",
-      "year": 2023,
-      "tags": [
-        "llm",
-        "nlp",
-        "neural networks"
-      ],
-      "themes": [
-        "nlp",
-        "llm"
-      ],
-      "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.549",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Paper Plain: Making Medical Research Papers Approachable to Healthcare Consumers with Natural Language Processing",
-      "authors": "Tal August, Lucy Lu Wang, Jonathan Bragg, Marti A. Hearst, Andrew Head, Kyle Lo",
-      "venue": "ACM TOCHI 2023",
-      "year": 2023,
-      "tags": [
-        "nlp",
-        "llm",
-        "human-centered ai"
-      ],
-      "themes": [
-        "nlp",
-        "llm"
-      ],
-      "url": "https://arxiv.org/abs/2203.00130",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Towards Fairness-aware Adversarial Network Pruning",
-      "authors": "Lei Zhang, Zhibo Wang, Xiaowei Dong, Yunhe Feng, Xiaoyi Pang, Zhifei Zhang, Kui Ren",
-      "venue": "ICCV 2023",
-      "year": 2023,
-      "tags": [
-        "fairness",
-        "neural networks",
-        "bias"
-      ],
-      "themes": [
-        "fairness"
-      ],
-      "url": "https://doi.org/10.1109/ICCV51070.2023.00477",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Closing the Gender Gap in Patenting: Evidence from a Randomized Control Trial at the USPTO",
-      "authors": "Nicholas Pairolero, Andrew A. Toole, Peter-Anthony Pappas, Charles deGrazia, Mike Teodorescu",
-      "venue": "SSRN 2022",
-      "year": 2022,
-      "tags": [
-        "fairness",
-        "diversity",
-        "bias"
-      ],
-      "themes": [
-        "fairness"
-      ],
-      "url": "https://doi.org/10.2139/ssrn.4265093",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Do the Ends Justify the Means? Variation in the Distributive and Procedural Fairness of Machine Learning Algorithms",
-      "authors": "Lily Morse, Mike Horia M. Teodorescu, Yazeed Awwad, Gerald C. Kane",
-      "venue": "Journal of Business Ethics 2022",
-      "year": 2022,
-      "tags": [
-        "fairness",
-        "bias",
-        "ethics"
-      ],
-      "themes": [
-        "fairness",
-        "ethics"
-      ],
-      "url": "https://doi.org/10.1007/s10551-021-04939-5",
       "hero": false,
       "selected": false
     },
@@ -717,23 +1029,6 @@ window.RAISE_SITE_DATA = {
       "selected": false
     },
     {
-      "title": "Privacy-Aware Adversarial Network in Human Mobility Prediction",
-      "authors": "Yuting Zhan, Hamed Haddadi, Afra Mashhadi",
-      "venue": "arXiv 2022",
-      "year": 2022,
-      "tags": [
-        "privacy",
-        "neural networks",
-        "generative ai"
-      ],
-      "themes": [
-        "privacy"
-      ],
-      "url": "https://arxiv.org/abs/2208.05009",
-      "hero": false,
-      "selected": false
-    },
-    {
       "title": "Situating Search",
       "authors": "Chirag Shah, Emily M. Bender",
       "venue": "CHIIR 2022",
@@ -748,25 +1043,6 @@ window.RAISE_SITE_DATA = {
         "ethics"
       ],
       "url": "https://doi.org/10.1145/3498366.3505816",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "AI and the Everything in the Whole Wide World Benchmark",
-      "authors": "Inioluwa Deborah Raji, Emily M. Bender, Amandalynne Paullada, Emily Denton, Alex Hanna",
-      "venue": "NeurIPS 2021 Datasets & Benchmarks",
-      "year": 2021,
-      "tags": [
-        "nlp",
-        "ethics",
-        "bias"
-      ],
-      "themes": [
-        "nlp",
-        "ethics",
-        "fairness"
-      ],
-      "url": "https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/084b6fbb10729ed4da8c3d3f5a3ae7c9-Abstract-round2.html",
       "hero": false,
       "selected": false
     },
@@ -786,94 +1062,6 @@ window.RAISE_SITE_DATA = {
       "url": "https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.24444",
       "hero": false,
       "selected": false
-    },
-    {
-      "title": "Determining systematic differences in human graders for machine learning-based automated hiring",
-      "authors": "Mike H. M. Teodorescu, Nailya Ordabayeva, Marios Kokkodis, Abhishek Unnam, Varun Aggarwal",
-      "venue": "The Brookings Institution 2021",
-      "year": 2021,
-      "tags": [
-        "fairness",
-        "bias",
-        "neural networks"
-      ],
-      "themes": [
-        "fairness"
-      ],
-      "url": "https://www.brookings.edu/articles/determining-systematic-differences-in-human-graders-for-machine-learning-based-automated-hiring/",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Failures of Fairness in Automation Require a Deeper Understanding of Human-ML Augmentation",
-      "authors": "Mike H. M. Teodorescu, Lily Morse, Yazeed Awwad, Gerald C. Kane",
-      "venue": "MIS Quarterly 2021",
-      "year": 2021,
-      "tags": [
-        "accountability",
-        "fairness",
-        "human-centered ai"
-      ],
-      "themes": [
-        "fairness"
-      ],
-      "url": "https://doi.org/10.25300/MISQ/2021/16535",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "Machine Learning Fairness is Computationally Difficult and Algorithmically Unsatisfactorily Solved",
-      "authors": "Mike H.M. Teodorescu, Xinyu Yao",
-      "venue": "HPEC 2021",
-      "year": 2021,
-      "tags": [
-        "fairness",
-        "ethics",
-        "neural networks"
-      ],
-      "themes": [
-        "fairness",
-        "ethics"
-      ],
-      "url": "https://doi.org/10.1109/HPEC49654.2021.9622861",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "No Walk in the Park: The Viability and Fairness of Social Media Analysis for Parks and Recreational Policy Making",
-      "authors": "Afra Mashhadi, Samantha G. Winder, Emilia H. Lia, Spencer A. Wood",
-      "venue": "ICWSM 2021",
-      "year": 2021,
-      "tags": [
-        "fairness",
-        "bias",
-        "social media"
-      ],
-      "themes": [
-        "fairness"
-      ],
-      "url": "https://doi.org/10.1609/icwsm.v15i1.18071",
-      "hero": false,
-      "selected": false
-    },
-    {
-      "title": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? 🦜",
-      "shortTitle": "On the dangers of stochastic parrots",
-      "authors": "Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, Shmargaret Shmitchell",
-      "venue": "ACM FAccT 2021",
-      "year": 2021,
-      "tags": [
-        "nlp",
-        "llm",
-        "bias"
-      ],
-      "themes": [
-        "llm",
-        "fairness"
-      ],
-      "url": "https://doi.org/10.1145/3442188.3445922",
-      "hero": false,
-      "selected": true
     },
     {
       "title": "Towards Fairness-Aware Ranking by Defining Latent Groups Using Inferred Features",
@@ -909,6 +1097,168 @@ window.RAISE_SITE_DATA = {
       "url": "https://doi.org/10.1145/3432922",
       "hero": false,
       "selected": false
+    }
+  ],
+  "thrusts": [
+    {
+      "key": "applied",
+      "short": "Applied AI",
+      "name": "Applied AI in Underserved Areas",
+      "blurb": "AI in areas underserved by market incentives, especially the public sector and the physical, life, and social sciences."
+    },
+    {
+      "key": "epistemic",
+      "short": "Epistemic foundations",
+      "name": "Epistemological Foundations of AI",
+      "blurb": "How AI systems generate and justify claims: how errors arise, when to abstain, and how to communicate uncertainty."
+    },
+    {
+      "key": "open",
+      "short": "Open & specialized",
+      "name": "Open & Specialized Systems",
+      "blurb": "Smaller, open-weight models that communities can adapt, fine-tune, and govern for specialized settings."
+    }
+  ],
+  "projects": [
+    {
+      "id": "policybridge",
+      "name": "Policy Bridge",
+      "partner": "City of Seattle",
+      "thrust": "applied",
+      "status": "active",
+      "summary": "AI-assisted policy analysis with the City of Seattle.",
+      "link": {
+        "label": "Explainer",
+        "url": "https://mayuresh747.github.io/regulatory-rag-explainer/"
+      },
+      "linkTodo": null,
+      "image": "assets/projects/policybridge.webp"
+    },
+    {
+      "id": "kuow",
+      "name": "AI Governance at KUOW",
+      "partner": "KUOW Public Radio",
+      "thrust": "applied",
+      "status": "active",
+      "summary": "Helping a public newsroom set policy for responsible use of AI.",
+      "link": {
+        "label": "Project page",
+        "url": "project-kuow.html"
+      },
+      "linkTodo": null,
+      "image": "assets/projects/kuow.webp"
+    },
+    {
+      "id": "iceout",
+      "name": "ICEOUT.org trend analysis",
+      "partner": "ICEOUT.org",
+      "thrust": "applied",
+      "status": "planned",
+      "summary": "Trend analysis of community reports of immigration enforcement on ICEOUT.org.",
+      "link": {
+        "label": "Project page",
+        "url": "project-iceout.html"
+      },
+      "linkTodo": null,
+      "image": "assets/projects/iceout.webp"
+    },
+    {
+      "id": "misinfo",
+      "name": "Misinformation & health myths",
+      "partner": "Tanu Mitra's group",
+      "thrust": "applied",
+      "status": "papers",
+      "summary": "Auditing platforms and LLMs for misinformation, from COVID-19 to opioid use disorder.",
+      "link": {
+        "label": "GitHub",
+        "url": "https://github.com/hayoungjungg/MythTriage"
+      },
+      "linkTodo": null,
+      "image": "assets/projects/misinfo.webp"
+    },
+    {
+      "id": "claimdb",
+      "name": "ClaimDB",
+      "partner": "Chirag Shah",
+      "thrust": "epistemic",
+      "status": "papers",
+      "summary": "A fact-verification benchmark where the evidence for each claim lives in large databases (ACL 2026).",
+      "link": {
+        "label": "Project page",
+        "url": "https://claimdb.github.io/"
+      },
+      "linkTodo": null,
+      "image": "assets/projects/claimdb.webp"
+    },
+    {
+      "id": "epistemic-alignment",
+      "name": "Epistemic Alignment",
+      "partner": "Nick Clark",
+      "thrust": "epistemic",
+      "status": "active",
+      "summary": "A framework for how LLMs should deliver knowledge to match what users actually need.",
+      "link": {
+        "label": "Project page",
+        "url": "project-epistemic-alignment.html"
+      },
+      "linkTodo": null,
+      "image": "assets/projects/epistemic-alignment.webp"
+    },
+    {
+      "id": "metacognition",
+      "name": "Metacognition",
+      "partner": "Ray",
+      "thrust": "epistemic",
+      "status": "preliminary",
+      "summary": "Do models know what they know? Early work on self-monitoring in LLMs.",
+      "link": {
+        "label": "Project page",
+        "url": "project-metacognition.html"
+      },
+      "linkTodo": null,
+      "image": "assets/projects/metacognition.webp"
+    },
+    {
+      "id": "abstention",
+      "name": "Abstention in LLMs",
+      "partner": "Bingbing Wen",
+      "thrust": "epistemic",
+      "status": "papers",
+      "summary": "When should a model decline to answer? A survey and experiments on abstention.",
+      "link": {
+        "label": "Project page",
+        "url": "https://bbwen.github.io/publications/abstention-survey"
+      },
+      "linkTodo": null,
+      "image": "assets/projects/abstention.webp"
+    },
+    {
+      "id": "spuriverse",
+      "name": "SpuriVerse",
+      "partner": "Yiwei Yang",
+      "thrust": "epistemic",
+      "status": "papers",
+      "summary": "A benchmark of spurious correlations in vision-language models (NeurIPS 2025).",
+      "link": {
+        "label": "Project page",
+        "url": "https://yanyiwei.github.io/projects/spuriverse/index.html"
+      },
+      "linkTodo": null,
+      "image": "assets/projects/spuriverse.webp"
+    },
+    {
+      "id": "sidewalks",
+      "name": "Sidewalks / TraversRL",
+      "partner": "Bin Han",
+      "thrust": "open",
+      "status": "active",
+      "summary": "Generating traversable pedestrian pathways from aerial imagery with reinforcement learning (ECCV 2026).",
+      "link": {
+        "label": "GitHub",
+        "url": "https://github.com/BeanHam/2026-pathway-generation"
+      },
+      "linkTodo": null,
+      "image": "assets/projects/sidewalks.webp"
     }
   ]
 };
