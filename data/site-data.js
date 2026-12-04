@@ -77,7 +77,7 @@ window.RAISE_SITE_DATA = {
         }
       ],
       "hero": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "Agentic Abstention: Do Agents Know When to Stop Instead of Act?",
@@ -100,7 +100,7 @@ window.RAISE_SITE_DATA = {
         }
       ],
       "hero": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "Illusions of the Gold Standard: A Large-scale Analysis of Human Evaluation Protocols for Long-form Text Generation",
@@ -151,7 +151,7 @@ window.RAISE_SITE_DATA = {
       ],
       "url": "https://arxiv.org/abs/2605.13165",
       "hero": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "Beyond Cooperative Simulators: Generating Realistic User Personas for Robust Evaluation of LLM Agents",
@@ -186,7 +186,7 @@ window.RAISE_SITE_DATA = {
       ],
       "url": "https://arxiv.org/abs/2605.11388",
       "hero": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "MixAtlas: Uncertainty-aware Data Mixture Optimization for Multimodal LLM Midtraining",
@@ -270,7 +270,7 @@ window.RAISE_SITE_DATA = {
       ],
       "url": "https://arxiv.org/abs/2602.15259",
       "hero": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "Clarify or Answer: Reinforcement Learning for Agentic VQA with Context Under-specification",
@@ -310,7 +310,7 @@ window.RAISE_SITE_DATA = {
         }
       ],
       "hero": false,
-      "selected": false
+      "selected": true
     },
     {
       "title": "PROPER Agents: Proactivity Driven Personalized Agents for Advancing Knowledge Gap Navigation",
@@ -385,7 +385,7 @@ window.RAISE_SITE_DATA = {
       "url": "https://arxiv.org/abs/2506.00308",
       "heroImage": "assets/hero/myth-triage-switchyard.webp",
       "hero": true,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Bidirectional Human-AI Alignment: Emerging Challenges and Opportunities",
@@ -405,7 +405,7 @@ window.RAISE_SITE_DATA = {
       "url": "https://dl.acm.org/doi/abs/10.1145/3706599.3716291",
       "heroImage": "assets/hero/bidirectional-alignment-apparatus.webp",
       "hero": true,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Exposure to content written by large language models can reduce stigma around opioid use disorder in online communities",
@@ -444,7 +444,7 @@ window.RAISE_SITE_DATA = {
       "url": "https://openreview.net/pdf?id=Orvjm9UqH2",
       "heroImage": "assets/hero/epistemic-library-viewer.webp",
       "hero": true,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Mind the Value-Action Gap: Do LLMs Act in Alignment with Their Values?",
@@ -463,7 +463,7 @@ window.RAISE_SITE_DATA = {
       ],
       "url": "https://arxiv.org/abs/2501.15463",
       "hero": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Towards Designing Social Interventions for Online Climate Change Denialism Discussions",
@@ -481,7 +481,7 @@ window.RAISE_SITE_DATA = {
       ],
       "url": "https://arxiv.org/abs/2507.06561",
       "hero": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Escaping the SpuriVerse",
