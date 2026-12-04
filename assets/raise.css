@@ -486,6 +486,8 @@ image-slot { background: var(--sand-2); --is-placeholder-color: var(--ink-3); di
 /* event / ai-for-all page */
 .event-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; margin: clamp(28px, 4vw, 40px) 0; }
 .event-meta__cell { background: var(--paper); padding: 20px 22px; }
+.event-meta--past { margin-top: 0; }
+.event-meta--past .event-meta__value { font-size: 17px; color: var(--ink-2); }
 .event-meta__label { font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 8px; }
 .event-meta__value { font-family: var(--serif); font-size: 19px; line-height: 1.3; }
 .project-card { border: 1px solid var(--line); border-left: 3px solid var(--purple); border-radius: 4px; padding: 24px 26px; background: var(--paper); }
