@@ -168,7 +168,7 @@ window.RAISE_SITE_DATA = {
       ],
       "url": "https://arxiv.org/abs/2605.13165",
       "hero": false,
-      "selected": true
+      "selected": false
     },
     {
       "title": "Beyond Cooperative Simulators: Generating Realistic User Personas for Robust Evaluation of LLM Agents",
@@ -325,7 +325,7 @@ window.RAISE_SITE_DATA = {
       "selected": false
     },
     {
-      "title": "Knowing Isn't Understanding: Re-grounding Generative Proactivity with Epistemic and Behavioral Insight",
+      "title": "Position: Knowing Isn't Understanding: Re-grounding Generative Proactivity with Epistemic and Behavioral Insight",
       "authors": "Kirandeep Kaur, Xingda Lyu, Chirag Shah",
       "venue": "ICML 2026",
       "year": 2026,
@@ -383,7 +383,7 @@ window.RAISE_SITE_DATA = {
     {
       "title": "PROPER Agents: Proactivity Driven Personalized Agents for Advancing Knowledge Gap Navigation",
       "authors": "Kirandeep Kaur, Vinayak Gupta, Aditya Gupta, Chirag Shah",
-      "venue": "ACL 2026",
+      "venue": "Findings of ACL 2026",
       "year": 2026,
       "tags": [
         "proactive agents",
@@ -394,6 +394,185 @@ window.RAISE_SITE_DATA = {
         "llm"
       ],
       "url": "https://arxiv.org/abs/2601.09926",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Epistemic Parity: Reproducibility as an Evaluation Metric for Differential Privacy",
+      "authors": "Lucas Rosenblatt, Bernease Herman, Anastasia Holovenko, Wonkwon Lee, Joshua Loftus, Elizabeth McKinnie, Taras Rumezhak, Andrii Stadnik, Bill Howe, Julia Stoyanovich",
+      "venue": "Communications of the ACM 69(7)",
+      "year": 2026,
+      "tags": [
+        "differential privacy",
+        "reproducibility"
+      ],
+      "themes": [
+        "privacy"
+      ],
+      "url": "https://doi.org/10.1145/3807967",
+      "hero": false,
+      "selected": true
+    },
+    {
+      "title": "ValueVet: Auditing Recommender Systems for Fairness and Value Alignment Using Constitutional AI Principles",
+      "authors": "Julia Kharchenko, Chirag Shah",
+      "venue": "RecSys 2026",
+      "year": 2026,
+      "tags": [
+        "recommender systems",
+        "auditing"
+      ],
+      "themes": [
+        "fairness",
+        "alignment"
+      ],
+      "url": "https://doi.org/10.1145/3773078.3841265",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "A Design Science Framework for Human-Agent Teams in Information Retrieval",
+      "authors": "Chirag Shah, Lynda Tamine, Mouly Dewan",
+      "venue": "ICTIR 2026",
+      "year": 2026,
+      "tags": [
+        "human-agent teams",
+        "information retrieval"
+      ],
+      "themes": [
+        "search"
+      ],
+      "url": "https://doi.org/10.1145/3805713.3820408",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "TopicTune: A Topic Alignment Approach to Improve LLMs Reasoning on Social Questions",
+      "authors": "Maryam Amirizaniani, Baktash Ansari, Chirag Shah, Afra Mashhadi",
+      "venue": "ICTIR 2026",
+      "year": 2026,
+      "tags": [
+        "reasoning",
+        "social questions"
+      ],
+      "themes": [
+        "llm"
+      ],
+      "url": "https://doi.org/10.1145/3805713.3820427",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "LLM-driven Usefulness Judgment for Web Search Evaluation",
+      "authors": "Mouly Dewan, Jiqun Liu, Aditya Gautam, Chirag Shah",
+      "venue": "ICTIR 2026",
+      "year": 2026,
+      "tags": [
+        "evaluation",
+        "web search"
+      ],
+      "themes": [
+        "search",
+        "llm"
+      ],
+      "url": "https://doi.org/10.1145/3805713.3820429",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Rethinking Human-AI Collaboration in Information Seeking: Why Epistemic Incompatibility Demands New Design Paradigms",
+      "authors": "Chirag Shah",
+      "venue": "CHIIR 2026",
+      "year": 2026,
+      "tags": [
+        "human-ai collaboration",
+        "information seeking"
+      ],
+      "themes": [
+        "search"
+      ],
+      "url": "https://doi.org/10.1145/3786304.3787946",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Efficient and Responsible Adaptation of Large Language Models for Robust Top-k Recommendations",
+      "authors": "Kirandeep Kaur, Vinayak Gupta, Manya Chadha, Chirag Shah",
+      "venue": "ACM Transactions on Recommender Systems",
+      "year": 2026,
+      "tags": [
+        "recommender systems"
+      ],
+      "themes": [
+        "fairness",
+        "llm"
+      ],
+      "url": "https://doi.org/10.1145/3774778",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "TRUE: A Reproducible Framework for LLM-driven Relevance Judgment in Information Retrieval",
+      "authors": "Mouly Dewan, Jiqun Liu, Chirag Shah",
+      "venue": "WSDM 2026",
+      "year": 2026,
+      "tags": [
+        "relevance judgment",
+        "evaluation"
+      ],
+      "themes": [
+        "search",
+        "llm"
+      ],
+      "url": "https://doi.org/10.1145/3773966.3779397",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Why \"Human-AI Collaboration\" Obscures What Actually Happens in Information Seeking",
+      "authors": "Chirag Shah, Lynda Tamine",
+      "venue": "Journal of the Association for Information Science and Technology",
+      "year": 2026,
+      "tags": [
+        "human-ai collaboration",
+        "information seeking"
+      ],
+      "themes": [
+        "search"
+      ],
+      "url": "https://doi.org/10.1002/asi.70059",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "SimGuide: Typed Multi-Context User Representations for Preference-Conditioned Generation",
+      "authors": "Chirag Shah",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "tags": [
+        "personalization"
+      ],
+      "themes": [
+        "llm"
+      ],
+      "url": "https://arxiv.org/abs/2608.24888",
+      "hero": false,
+      "selected": false
+    },
+    {
+      "title": "Feedback-Aware MCTS for Goal-Oriented Information Seeking",
+      "authors": "Harshita Chopra, Chirag Shah",
+      "venue": "NeurIPS 2025",
+      "year": 2025,
+      "tags": [
+        "information seeking",
+        "planning"
+      ],
+      "themes": [
+        "search",
+        "llm"
+      ],
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/bc634a1a1203d0b10d33ededea67e4d5-Abstract-Conference.html",
       "hero": false,
       "selected": false
     },
