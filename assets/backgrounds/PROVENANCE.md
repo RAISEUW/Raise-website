@@ -4,7 +4,6 @@ Confirm the rights for each image before launch. None of these images were gener
 
 ## Backgrounds
 - `seattle-central-library.webp`: "The Seattle Central Library, interior view. Seattle, Washington" by Carol M. Highsmith (2009). Library of Congress, Prints and Photographs Division, LCCN 2010630664. **Public domain.** Credit line: "Carol M. Highsmith's America, Library of Congress, Prints and Photographs Division." This is a 1299px screen capture of the Wikimedia Commons rendition. **TODO:** replace it with the full-resolution LOC/Commons file (5762×4096) before launch.
-- `uw-campus-autumn.webp`: UW campus photo from `img/uw_campus.png` in billhowe/raise-talk-2026, cropped to remove the baked-in UW wordmark and W logo. This looks like a UW brand wallpaper. **TODO:** confirm a UW unit site may use it.
 
 ## Project tiles (`assets/projects/`)
 These are screen captures of the projects' own published figures and pages. **TODO:** ask each owner for a clean export.
