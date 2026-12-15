@@ -1235,13 +1235,13 @@ window.RAISE_SITE_DATA = {
     {
       "id": "sidewalks",
       "name": "Sidewalks / TraversRL",
-      "partner": "Bin Han",
+      "partner": "Bin Han, Navneeth Dhamotharan",
       "thrust": "open",
       "status": "active",
-      "summary": "Generating traversable pedestrian pathways from aerial imagery with reinforcement learning (ECCV 2026).",
+      "summary": "Mapping connected, routable sidewalk networks from aerial imagery with reinforcement learning and procedurally generated training data (ECCV 2026).",
       "link": {
-        "label": "GitHub",
-        "url": "https://github.com/BeanHam/2026-pathway-generation"
+        "label": "Project page",
+        "url": "project-sidewalks.html"
       },
       "linkTodo": null,
       "image": "assets/projects/sidewalks.webp"

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build the RAISE-hosted project pages (project-<id>.html) for gallery tiles
-that have no GitHub repo or project page of their own.
+that have no project page of their own, or that need more than their repo shows.
 
 Page text lives here; header and footer are copied from talks.html so the pages
 match the rest of the site. Run: python3 scripts/build_project_pages.py
@@ -60,6 +60,20 @@ PAGES = {
         ],
         "links": [],
         "image_alt": "Illustration: a reliability diagram comparing a model's confidence to its accuracy.",
+    },
+    "sidewalks": {
+        "name": "TraversRL",
+        "partner": "Bin Han, Navneeth Dhamotharan, Robert Wolfe, Bill Howe",
+        "status": "ECCV 2026",
+        "dek": "Mapping connected, routable sidewalk networks from aerial imagery, without hand-labeled training data.",
+        "body": [
+            "To plan a trip in a wheelchair or with a stroller, you need a sidewalk map that connects: crossings that join sidewalks, paths that continue past a tree or a parked truck. Most cities have no such map, and the usual approach of labeling sidewalk pixels in aerial images leaves broken fragments that cannot be routed. Hand-labeled training data for this task is also scarce.",
+            "The model. TraversRL treats mapping as a sequence of decisions. A reinforcement learning agent starts on an aerial image and grows the pathway network step by step, as if walking it. Each step is a short or long move in a chosen direction, so the agent can follow complex layouts and bridge gaps where trees or shadows hide the path. Its reward combines a global term for how well the whole network connects with a local term for placing each segment precisely.",
+            "The training data generator. PathwaySynth generates training examples procedurally, each with an exact ground-truth pathway network, so the model can learn without hand-labeled maps of real cities.",
+            "Across three intersection datasets and three visual backbones, TraversRL beats a state-of-the-art segmentation baseline on buffered IoU and more than doubles its connectivity scores.",
+        ],
+        "links": [("Paper (arXiv)", "https://arxiv.org/abs/2607.17479"), ("Code (GitHub)", "https://github.com/BeanHam/2026-pathway-generation")],
+        "image_alt": "TraversRL output: a generated pedestrian pathway network drawn over aerial imagery of an intersection.",
     },
 }
 
