@@ -74,7 +74,7 @@ window.RAISE_SITE_DATA = {
       "selected": false
     },
     {
-      "title": "TraversRL: Traversable Pedestrian Pathway Generation With Reinforcement Learning",
+      "title": "TraversRL: Urban Accessibility without Training Data",
       "authors": "Bin Han, Robert Wolfe, Bill Howe",
       "venue": "ECCV 2026",
       "year": 2026,
