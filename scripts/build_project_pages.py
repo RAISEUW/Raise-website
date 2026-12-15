@@ -51,7 +51,7 @@ PAGES = {
     },
     "metacognition": {
         "name": "Metacognition",
-        "partner": "Ray",
+        "partner": "Ruixin (Ray) Yang",
         "status": "Preliminary",
         "dek": "Do models know what they know? Early work on self-monitoring in LLMs.",
         "body": [

@@ -1149,20 +1149,6 @@ window.RAISE_SITE_DATA = {
       "image": "assets/projects/kuow.webp"
     },
     {
-      "id": "iceout",
-      "name": "ICEOUT.org trend analysis",
-      "partner": "ICEOUT.org",
-      "thrust": "applied",
-      "status": "planned",
-      "summary": "Trend analysis of community reports of immigration enforcement on ICEOUT.org.",
-      "link": {
-        "label": "Project page",
-        "url": "project-iceout.html"
-      },
-      "linkTodo": null,
-      "image": "assets/projects/iceout.webp"
-    },
-    {
       "id": "misinfo",
       "name": "Misinformation & health myths",
       "partner": "Tanu Mitra's group",
@@ -1207,7 +1193,7 @@ window.RAISE_SITE_DATA = {
     {
       "id": "metacognition",
       "name": "Metacognition",
-      "partner": "Ray",
+      "partner": "Ruixin (Ray) Yang",
       "thrust": "epistemic",
       "status": "preliminary",
       "summary": "Do models know what they know? Early work on self-monitoring in LLMs.",
@@ -1259,6 +1245,20 @@ window.RAISE_SITE_DATA = {
       },
       "linkTodo": null,
       "image": "assets/projects/sidewalks.webp"
+    },
+    {
+      "id": "iceout",
+      "name": "ICEOUT.org trend analysis",
+      "partner": "ICEOUT.org",
+      "thrust": "applied",
+      "status": "planned",
+      "summary": "Trend analysis of community reports of immigration enforcement on ICEOUT.org.",
+      "link": {
+        "label": "Project page",
+        "url": "project-iceout.html"
+      },
+      "linkTodo": null,
+      "image": "assets/projects/iceout.webp"
     }
   ]
 };
