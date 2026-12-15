@@ -1220,7 +1220,7 @@ window.RAISE_SITE_DATA = {
     },
     {
       "id": "spuriverse",
-      "name": "SpuriVerse",
+      "name": "Spurious correlations",
       "partner": "Yiwei Yang",
       "thrust": "epistemic",
       "status": "papers",
