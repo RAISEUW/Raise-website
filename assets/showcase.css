@@ -138,3 +138,5 @@ a.ptile--minimal:hover .ptile__name { color: var(--purple); }
 .project-page__people { font-weight: 600; }
 .project-page__links { list-style: none; padding: 0; margin: 0 0 1.5em; display: flex; flex-wrap: wrap; gap: 8px 20px; }
 @media (max-width: 760px) { .project-page { grid-template-columns: 1fr; gap: 24px; } }
+.project-page__text .project-page__figure { margin: 8px 0 20px; border: 0; background: none; }
+.project-page__figure figcaption { padding-top: 8px; font-size: 13px; color: var(--ink-2, #555); }
