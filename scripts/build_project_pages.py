@@ -93,7 +93,7 @@ def page(pid, p, head, foot):
     h = head.replace(head[head.index("<title>"):head.index("</title>") + 8], f"<title>{title}</title>")
     start = h.index('<meta name="description"')
     end = h.index(">", start) + 1
-    h = h[:start] + f'<meta name="description" content="{escape(p["dek"])}" />\n<meta name="robots" content="noindex" />' + h[end:]
+    h = h[:start] + f'<meta name="description" content="{escape(p["dek"])}" />' + h[end:]
     h = h.replace('<link rel="stylesheet" href="assets/raise.css" />', '<link rel="stylesheet" href="assets/raise.css" />\n<link rel="stylesheet" href="assets/showcase.css" />')
     body = "\n".join(f"        <p>{escape(t)}</p>" for t in p["body"])
     extra = ""
