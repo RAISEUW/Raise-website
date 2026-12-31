@@ -140,3 +140,19 @@ a.ptile--minimal:hover .ptile__name { color: var(--purple); }
 @media (max-width: 760px) { .project-page { grid-template-columns: 1fr; gap: 24px; } }
 .project-page__text .project-page__figure { margin: 8px 0 20px; border: 0; background: none; }
 .project-page__figure figcaption { padding-top: 8px; font-size: 13px; color: var(--ink-2, #555); }
+
+/* Three tenets beside the intro on the first screen */
+.bghero--full .bghero__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); column-gap: clamp(32px, 5vw, 80px); align-content: end; }
+.bghero--full .bghero__inner > .gallery { grid-column: 1 / -1; }
+.tenets { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 28px); align-self: end; }
+.tenet { border-top: 1px solid rgba(255,255,255,.35); padding-top: 12px; }
+.tenet__name { margin: 0 0 4px; font-family: var(--serif); font-weight: 500; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.2; color: #fff; }
+.tenet__aim { margin: 0 0 6px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.72); }
+.tenet__text { margin: 0; font-size: 14px; line-height: 1.45; color: rgba(255,255,255,.82); }
+@media (max-width: 960px) {
+  .bghero--full .bghero__inner { grid-template-columns: minmax(0, 1fr); row-gap: 24px; }
+}
+@media (max-width: 600px) {
+  .tenets { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .tenet__text { display: none; }
+}
