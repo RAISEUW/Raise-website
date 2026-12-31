@@ -74,7 +74,7 @@ window.RAISE_SITE_DATA = {
       "selected": false
     },
     {
-      "title": "TraversRL: Traversable Pedestrian Pathway Generation With Reinforcement Learning",
+      "title": "TraversRL: Urban Accessibility without Training Data",
       "authors": "Bin Han, Robert Wolfe, Bill Howe",
       "venue": "ECCV 2026",
       "year": 2026,
@@ -1149,20 +1149,6 @@ window.RAISE_SITE_DATA = {
       "image": "assets/projects/kuow.webp"
     },
     {
-      "id": "iceout",
-      "name": "ICEOUT.org trend analysis",
-      "partner": "ICEOUT.org",
-      "thrust": "applied",
-      "status": "planned",
-      "summary": "Trend analysis of community reports of immigration enforcement on ICEOUT.org.",
-      "link": {
-        "label": "Project page",
-        "url": "project-iceout.html"
-      },
-      "linkTodo": null,
-      "image": "assets/projects/iceout.webp"
-    },
-    {
       "id": "misinfo",
       "name": "Misinformation & health myths",
       "partner": "Tanu Mitra's group",
@@ -1207,7 +1193,7 @@ window.RAISE_SITE_DATA = {
     {
       "id": "metacognition",
       "name": "Metacognition",
-      "partner": "Ray",
+      "partner": "Ruixin (Ray) Yang",
       "thrust": "epistemic",
       "status": "preliminary",
       "summary": "Do models know what they know? Early work on self-monitoring in LLMs.",
@@ -1234,7 +1220,7 @@ window.RAISE_SITE_DATA = {
     },
     {
       "id": "spuriverse",
-      "name": "SpuriVerse",
+      "name": "Spurious correlations",
       "partner": "Yiwei Yang",
       "thrust": "epistemic",
       "status": "papers",
@@ -1249,16 +1235,30 @@ window.RAISE_SITE_DATA = {
     {
       "id": "sidewalks",
       "name": "Sidewalks / TraversRL",
-      "partner": "Bin Han",
+      "partner": "Bin Han, Navneeth Dhamotharan",
       "thrust": "open",
       "status": "active",
-      "summary": "Generating traversable pedestrian pathways from aerial imagery with reinforcement learning (ECCV 2026).",
+      "summary": "Mapping connected, routable sidewalk networks from aerial imagery with reinforcement learning and procedurally generated training data (ECCV 2026).",
       "link": {
-        "label": "GitHub",
-        "url": "https://github.com/BeanHam/2026-pathway-generation"
+        "label": "Project page",
+        "url": "project-sidewalks.html"
       },
       "linkTodo": null,
       "image": "assets/projects/sidewalks.webp"
+    },
+    {
+      "id": "iceout",
+      "name": "ICEOUT.org trend analysis",
+      "partner": "ICEOUT.org",
+      "thrust": "applied",
+      "status": "planned",
+      "summary": "Trend analysis of community reports of immigration enforcement on ICEOUT.org.",
+      "link": {
+        "label": "Project page",
+        "url": "project-iceout.html"
+      },
+      "linkTodo": null,
+      "image": "assets/projects/iceout.webp"
     }
   ]
 };
